@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kopi Literasi | Coffee & Reading Space</title>
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- feather icon -->
+    <script src="https://unpkg.com/feather-icons"></script>
+    
+    <!-- font awesome for cart icon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- favicon -->
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+</head>
+
+<body>
+    <!-- navbar start -->
+    <nav class="navbar">
+        <a href="#" class="navbar-logo">Kopi<span>Literasi</span>.</a>
+        
+        <div class="navbar-nav">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">Tentang Kami</a>
+            <a href="#menu" class="nav-link">Menu</a>
+            <a href="#contact" class="nav-link">Kontak</a>
+        </div>
+        
+        <div class="navbar-extra">
+            <div class="search-container">
+                <i data-feather="search" class="search-icon"></i>
+                <input type="text" class="search-input" placeholder="Cari menu...">
+                <div class="search-results"></div>
+            </div>
+            
+            <div class="cart-icon-container">
+                <a href="#" id="cart-button">
+                    <i data-feather="shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <div class="cart-dropdown">
+                    <div class="cart-items">
+                        <!-- Cart items will be added here dynamically -->
+                    </div>
+                    <div class="cart-total">
+                        <p>Total: <span class="total-price">IDR 0</span></p>
+                        <button class="checkout-btn">Checkout</button>
+                        <button class="clear-cart-btn">Kosongkan</button>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#" id="hamburger-menu">
+                <i data-feather="menu"></i>
+            </a>
+        </div>
+    </nav>
+    <!-- navbar end -->
+
+    <!-- hero section start -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <main class="content">
+            <h1 class="fade-in">Rasakan Sensasi <span>Kopi & Literasi</span></h1>
+            <p class="fade-in-delay">Tempat di mana setiap tegukan kopi menginspirasi setiap halaman yang dibaca.</p>
+            <a href="#menu" class="cta pulse">Lihat Menu</a>
+            <a href="#about" class="cta-secondary">Tentang Kami</a>
+        </main>
+        
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll untuk menjelajahi</p>
+        </div>
+    </section>
+    <!-- hero section end -->
+
+    <!-- about section start -->
+    <section id="about" class="about">
+        <div class="section-header">
+            <h2><span>Tentang</span> Kami</h2>
+            <p>Lebih dari sekadar kedai kopi</p>
+        </div>
+        
+        <div class="row">
+            <div class="about-img reveal">
+                <img src="img/tentang.jpg" alt="Tentang kami">
+                <div class="img-overlay">
+                    <p>Kopi Literasi sejak 2020</p>
+                </div>
+            </div>
+            <div class="content reveal">
+                <h3>Kenapa Memilih Kopi Literasi?</h3>
+                <p>Kami bukan hanya menyajikan kopi berkualitas, tetapi juga menciptakan ruang yang nyaman untuk membaca, berdiskusi, dan berkarya. Setiap pembelian kopi di sini turut mendukung program literasi kami.</p>
+                
+                <div class="features">
+                    <div class="feature">
+                        <i data-feather="book-open"></i>
+                        <h4>Perpustakaan Mini</h4>
+                        <p>Akses gratis ke koleksi buku pilihan</p>
+                    </div>
+                    <div class="feature">
+                        <i data-feather="wifi"></i>
+                        <h4>Wi-Fi Gratis</h4>
+                        <p>Koneksi internet cepat untuk belajar & bekerja</p>
+                    </div>
+                    <div class="feature">
+                        <i data-feather="users"></i>
+                        <h4>Komunitas Aktif</h4>
+                        <p>Diskusi buku & workshop rutin setiap minggu</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- about section end -->
+    
+    <!-- menu section start -->
+    <section id="menu" class="menu">
+        <div class="section-header">
+            <h2><span>Menu</span> Kami</h2>
+            <p>Pilihan terbaik dengan harga terjangkau</p>
+        </div>
+        
+        <div class="menu-filter">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="kopi">Kopi</button>
+            <button class="filter-btn" data-filter="non-kopi">Non-Kopi</button>
+            <button class="filter-btn" data-filter="snack">Snack</button>
+        </div>
+        
+        <div class="row">
+            <!-- Kopi Items -->
+            <div class="menu-card" data-category="kopi" data-price="22000">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="img/kopi 1.jpg" alt="Kopi Hitam" class="menu-card-img">
+                        <h3 class="menu-card-title">Kopi Hitam Original</h3>
+                        <p class="menu-card-desc">Kopi murni tanpa gula, rasa kuat dan aromatik</p>
+                        <p class="menu-card-price">IDR 22K</p>
+                        <button class="add-to-cart" data-name="Kopi Hitam Original" data-price="22000">+ Keranjang</button>
+                    </div>
+                    <div class="card-back">
+                        <h4>Detail Kopi</h4>
+                        <p>Arabika 100%, roasting medium, diseduh dengan V60.</p>
+                        <div class="rating">
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star"></i>
+                            <span>(4.2)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-card" data-category="kopi" data-price="15000">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="img/kopi 2.jpg" alt="Kopi Espresso" class="menu-card-img">
+                        <h3 class="menu-card-title">Espresso Shot</h3>
+                        <p class="menu-card-desc">Kopi pekat dengan crema tebal, energi instan</p>
+                        <p class="menu-card-price">IDR 15K</p>
+                        <button class="add-to-cart" data-name="Espresso Shot" data-price="15000">+ Keranjang</button>
+                    </div>
+                    <div class="card-back">
+                        <h4>Detail Kopi</h4>
+                        <p>Robusta premium, double shot, cocok untuk pecinta kopi kuat.</p>
+                        <div class="rating">
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <span>(4.9)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-card" data-category="kopi" data-price="13000">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="img/kopi 3.jpg" alt="Kopi Susu Soda" class="menu-card-img">
+                        <h3 class="menu-card-title">Kopi Susu Soda</h3>
+                        <p class="menu-card-desc">Inovasi kopi dengan soda dan susu segar</p>
+                        <p class="menu-card-price">IDR 13K</p>
+                        <button class="add-to-cart" data-name="Kopi Susu Soda" data-price="13000">+ Keranjang</button>
+                    </div>
+                    <div class="card-back">
+                        <h4>Detail Kopi</h4>
+                        <p>Kombinasi unik kopi, susu, dan soda, menyegarkan di siang hari.</p>
+                        <div class="rating">
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="half"></i>
+                            <span>(4.5)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-card" data-category="kopi" data-price="11000">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="img/kopi 4.jpg" alt="Kopi Susu" class="menu-card-img">
+                        <h3 class="menu-card-title">Kopi Susu Gula Aren</h3>
+                        <p class="menu-card-desc">Kopi dengan susu dan gula aren asli</p>
+                        <p class="menu-card-price">IDR 11K</p>
+                        <button class="add-to-cart" data-name="Kopi Susu Gula Aren" data-price="11000">+ Keranjang</button>
+                    </div>
+                    <div class="card-back">
+                        <h4>Detail Kopi</h4>
+                        <p>Rasa manis alami dari gula aren, cocok untuk pemula.</p>
+                        <div class="rating">
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Non-Kopi Items -->
+            <div class="menu-card" data-category="non-kopi" data-price="12000">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="img/teh jahe.jpg" alt="Teh Herbal" class="menu-card-img">
+                        <h3 class="menu-card-title">Teh Herbal Jahe</h3>
+                        <p class="menu-card-desc">Teh jahe hangat, baik untuk kesehatan</p>
+                        <p class="menu-card-price">IDR 12K</p>
+                        <button class="add-to-cart" data-name="Teh Herbal Jahe" data-price="12000">+ Keranjang</button>
+                    </div>
+                    <div class="card-back">
+                        <h4>Detail Minuman</h4>
+                        <p>Jahe segar, madu, dan lemon, menghangatkan tubuh.</p>
+                        <div class="rating">
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="half"></i>
+                            <span>(4.3)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-card" data-category="non-kopi" data-price="10000">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="img/coklat panas.webp" alt="Coklat Panas" class="menu-card-img">
+                        <h3 class="menu-card-title">Hot Chocolate</h3>
+                        <p class="menu-card-desc">Coklat panas dengan marshmallow</p>
+                        <p class="menu-card-price">IDR 10K</p>
+                        <button class="add-to-cart" data-name="Hot Chocolate" data-price="10000">+ Keranjang</button>
+                    </div>
+                    <div class="card-back">
+                        <h4>Detail Minuman</h4>
+                        <p>Coklat Belgia premium, disajikan dengan whipped cream.</p>
+                        <div class="rating">
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star"></i>
+                            <span>(4.1)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Snack Items -->
+            <div class="menu-card" data-category="snack" data-price="18000">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="img/roti bakar.webp" alt="Roti Bakar" class="menu-card-img">
+                        <h3 class="menu-card-title">Roti Bakar Special</h3>
+                        <p class="menu-card-desc">Roti bakar dengan keju dan coklat</p>
+                        <p class="menu-card-price">IDR 18K</p>
+                        <button class="add-to-cart" data-name="Roti Bakar Special" data-price="18000">+ Keranjang</button>
+                    </div>
+                    <div class="card-back">
+                        <h4>Detail Snack</h4>
+                        <p>Roti homemade dengan topping keju mozzarella dan meses coklat.</p>
+                        <div class="rating">
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <span>(5.0)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-card" data-category="snack" data-price="15000">
+                <div class="card-inner">
+                    <div class="card-front">
+                        <img src="img/brownies.png" alt="Brownies" class="menu-card-img">
+                        <h3 class="menu-card-title">Brownies Almond</h3>
+                        <p class="menu-card-desc">Brownies coklat dengan kacang almond</p>
+                        <p class="menu-card-price">IDR 15K</p>
+                        <button class="add-to-cart" data-name="Brownies Almond" data-price="15000">+ Keranjang</button>
+                    </div>
+                    <div class="card-back">
+                        <h4>Detail Snack</h4>
+                        <p>Brownies fudgy dengan topping almond panggang.</p>
+                        <div class="rating">
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="filled"></i>
+                            <i data-feather="star" class="half"></i>
+                            <span>(4.7)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- menu section end -->
+
+    <!-- contact section start -->
+    <section id="contact" class="contact">
+        <div class="section-header">
+            <h2><span>Kontak</span> Kami</h2>
+            <p>Hubungi kami untuk informasi lebih lanjut</p>
+        </div>
+        
+        <div class="row">
+            <div class="contact-info reveal">
+                <div class="info-item">
+                    <i data-feather="map-pin"></i>
+                    <div>
+                        <h4>Lokasi</h4>
+                        <p>Jl. pegantenan, desa potoan daya, kec. palengaan</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i data-feather="clock"></i>
+                    <div>
+                        <h4>Jam Operasional</h4>
+                        <p>Senin - Minggu: 07:00 - 22:00 WIB</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i data-feather="phone"></i>
+                    <div>
+                        <h4>Telepon</h4>
+                        <p>+62 858 2961 8913</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i data-feather="mail"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@kopiliterasi.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <form class="contact-form reveal">
+                <h3>Kirim Pesan</h3>
+                <div class="input-group">
+                    <i data-feather="user"></i>
+                    <input type="text" placeholder="Nama lengkap" required>
+                </div>
+                <div class="input-group">
+                    <i data-feather="mail"></i>
+                    <input type="email" placeholder="Email" required>
+                </div>
+                <div class="input-group">
+                    <i data-feather="phone"></i>
+                    <input type="tel" placeholder="Nomor handphone" required>
+                </div>
+                <div class="input-group">
+                    <i data-feather="message-square"></i>
+                    <textarea placeholder="Pesan Anda" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn">Kirim Pesan</button>
+            </form>
+        </div>
+    </section>
+    <!-- contact section end -->
+
+    <!-- footer start -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Kopi<span>Literasi</span>.</h3>
+                <p>Ruang di mana kopi bertemu kata-kata, menciptakan harmoni yang menginspirasi.</p>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Tautan Cepat</h4>
+                <div class="links">
+                    <a href="#home">Home</a>
+                    <a href="#about">Tentang Kami</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#contact">Kontak</a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h4>Ikuti Kami</h4>
+                <div class="socials">
+                    <a href="#"><i data-feather="instagram"></i></a>
+                    <a href="#"><i data-feather="twitter"></i></a>
+                    <a href="#"><i data-feather="facebook"></i></a>
+                    <a href="#"><i data-feather="youtube"></i></a>
+                </div>
+                <p>Berlangganan newsletter:</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Email Anda">
+                    <button><i data-feather="send"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>Created by <a href="#">Miftah0l Arifin</a>. | &copy; <span id="current-year">2025</span> Kopi Literasi. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- back to top button -->
+    <button id="back-to-top">
+        <i data-feather="arrow-up"></i>
+    </button>
+
+    <!-- notification toast -->
+    <div id="toast" class="toast">
+        <span class="toast-message">Item ditambahkan ke keranjang!</span>
+    </div>
+
+    <!-- feather icon -->
+    <script>
+        feather.replace();
+    </script>
+
+    <!-- my javascript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
